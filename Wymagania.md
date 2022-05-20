@@ -6,6 +6,8 @@ mvp1:
 - Jako organizator mogę pobrać link dla uczestników (do zapisów na sloty).
 - Jako uczestnik mogę obejrzeć stronę spotkania: organizatora, tytuł, podsumowanie, nie zajęte jeszcze sloty.
 - Jako uczestnik mogę zapisać się na wybrany termin spotkania wybierając go z listy dostępnych terminów i podając swoje imię.
+- System rezerwuje lock na termin/slot przed wyświetleniem okna "Podaj imię" przy rezerwacji slotu.
+- System wygasza lock na termin/slot po upływie 15 minut.
 
 n2h:
 - Jako organizator/uczestnik mogę się zalogować do aplikacji via Slack.

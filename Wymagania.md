@@ -24,4 +24,4 @@ n2h:
 - Jako zalogowany uczestnik mogę przeglądać spotkania na które jestem zapisany.
 
 n2h bardziej:
-- funkcjonalność planowania dogodnego terminu jak w doddle? ;)
+- funkcjonalność planowania dogodnego terminu jak w doddle?

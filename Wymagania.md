@@ -22,3 +22,6 @@ n2h:
 - Jako zalogowany organizator mogę przeglądać stworzone spotkania.
 - Jako zalogowany organizator mogę archiwizować przeszłe spotkania.
 - Jako zalogowany uczestnik mogę przeglądać spotkania na które jestem zapisany.
+
+n2h bardziej:
+- funkcjonalność planowania dogodnego terminu jak w doddle? ;)

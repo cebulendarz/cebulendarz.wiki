@@ -1,7 +1,7 @@
 Propozycja wymagań z podziałem na etapy/priorytety.
 
 mvp1:
-- Jako organizator mogę zaplanować nowe spotkanie podając: tytuł, podsumowanie, listę dostępnych terminów (data+godzina).
+- Jako organizator mogę zaplanować nowe spotkanie podając: tytuł, -podsumowanie-, listę dostępnych terminów (data+godzina).
 - Jako organizator mogę pobrać link do przyszłej edycji spotkania.
 - Jako organizator mogę pobrać link dla uczestników (do zapisów na sloty).
 - Jako uczestnik mogę obejrzeć stronę spotkania: organizatora, tytuł, podsumowanie, nie zajęte jeszcze sloty.

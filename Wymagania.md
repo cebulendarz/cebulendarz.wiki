@@ -12,6 +12,7 @@ mvp1:
   - Jeśli lock będzie zawierał datę to możemy to spokojnie ograć na ui i regułach firestore bez functions.
 
 n2h:
+- Generowanie zaproszenia (ical?) do pobrania od razu z widoku rezerwacji spotkania.
 - Jako organizator/uczestnik mogę się zalogować do aplikacji via Slack.
 - Jako organizator dostaję powiadomienie Slack o zapisie nowej osoby.
 - Jako organizator mogę wysłać na Slack zaproszenia na spotkanie bezpośrednio z aplikacji.
